@@ -1,0 +1,1 @@
+Here is the architecture design of the PINUS Website server.
