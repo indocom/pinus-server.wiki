@@ -12,7 +12,7 @@ For example:
 yarn model:generate --name sample --attributes name:string value:integer extra_data:array:string
 ```
 
-Table and attribute naming must adhere to our [Database convention]().
+Table and attribute naming must adhere to our [Database conventions](https://github.com/indocom/pinus-server/wiki/Database-Conventions).
 
 For the list of types available, refer the [Sequelize docs](https://sequelize.org/master/manual/model-basics.html#data-types). There is unfortunately no documentation on translating the Sequelize data type to the Sequelize CLI syntax, so you have to experiment a bit with it.
 
@@ -26,8 +26,15 @@ This command will create two files, a migration file, and a model file. You can 
 
 4. Remove the comments carried over from `sample.ts` as well.
 
-And you're done! Don't forget to migrate:
+5. Go to `models/index.ts`, import the model factory function, and call it as a new property to the `db` object. Refer to the `Sample` property there.
+
+We're done! Don't forget to migrate:
 
 ```bash
 yarn db:migrate
 ```
+
+To further check that your models are properly defined, you should [Implement data operation functions](https://github.com/indocom/pinus-server/wiki/Implementing-Data-Operations) and test by calling it.
+
+Moreover, it would be nice if the database is not so blank, so we can emulate the normal conditions. You can [Make a seed file](https://github.com/indocom/pinus-server/wiki/Making-a-Seed-File) to achieve that.
+
