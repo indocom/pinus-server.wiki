@@ -24,6 +24,8 @@ This command will create two files, a migration file, and a model file. You can 
 
 3. Adjust the definitions accordingly, such as the naming, attribute interface, the arguments in `sequelize.define()`, and so on.
 
+4. Remove the comments carried over from `sample.ts` as well.
+
 And you're done! Don't forget to migrate:
 
 ```bash
