@@ -12,7 +12,9 @@ For example:
 yarn model:generate --name sample --attributes name:string value:integer extra_data:array:string
 ```
 
-For the list of types available refer the [Sequelize docs](https://sequelize.org/master/manual/model-basics.html#data-types). There is unfortunately no documentation on translating the Sequelize data type to the Sequelize CLI syntax, so you have to experiment a bit with it.
+Table and attribute naming must adhere to our [Database convention]().
+
+For the list of types available, refer the [Sequelize docs](https://sequelize.org/master/manual/model-basics.html#data-types). There is unfortunately no documentation on translating the Sequelize data type to the Sequelize CLI syntax, so you have to experiment a bit with it.
 
 This command will create two files, a migration file, and a model file. You can leave the migration file as is (after checking out that everything is okay), but we need to wrangle with the model file.
 
