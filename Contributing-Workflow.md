@@ -2,10 +2,10 @@ To start contributing, follow the workflow below:
 
 1. Check out to `main` and pull the latest changes with `git pull`.
 
-2. Create a new branch with the format `<epic>/<issue>` with _snake_case_ naming. \
+2. Create a new branch with the format `<epic>/<issue>` with snake_case naming. \
 Example: `cms/fix-create-duplication`
 
-3. After finishing your changes, test it out thoroughly. After you are satisfied with it, remember to run the `yarn lint` to catch formatting errors.
+3. After finishing your changes, test it out thoroughly. After you are satisfied with it, remember to run `yarn lint` to catch formatting errors.
 
 3. When committing, write your commit message with _imperative mood_ (see: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/)). \
 You can also prefix your commit message with the epic. \
