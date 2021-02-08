@@ -1,9 +1,9 @@
-## [Architecture Design](https://github.com/indocom/pinus-server/wiki/Architecture-Design)
+### [Architecture Design](https://github.com/indocom/pinus-server/wiki/Architecture-Design)
 
-Contributing
+### Contributing
 - [Workflow](https://github.com/indocom/pinus-server/wiki/Contributing-Workflow)
 
-Database/Model
+### Database/Model
 - [Model development flow](https://github.com/indocom/pinus-server/wiki/Model-Development-Flow)
 - [Terminologies](https://github.com/indocom/pinus-server/wiki/Sequelize-Terminologies)
 - [Conventions](https://github.com/indocom/pinus-server/wiki/Database-Conventions)
