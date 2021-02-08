@@ -1,6 +1,8 @@
-Here is the architecture design of the PINUS Website server.
+### Architecture Diagram
 
 <img src="https://user-images.githubusercontent.com/24468110/107265457-3fe07e80-6a7f-11eb-9b1f-101df0946b98.png" width="850" height="340">
+
+***
 
 The architecture can be categorized into three layers:
 
