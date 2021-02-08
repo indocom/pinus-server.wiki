@@ -1,3 +1,5 @@
+- [Architecture Design](https://github.com/indocom/pinus-server/wiki/Architecture-Design)
+
 Contributing
 - [Workflow](https://github.com/indocom/pinus-server/wiki/Contributing-Workflow)
 
