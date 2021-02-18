@@ -16,22 +16,22 @@ Routers will be the first point-of-contact for incoming requests. The routers wi
 
 *Stack used*: Express (specifically, Express routers)
 
-### Handlers (`src/handlers`)
+### Handlers (`src/handlers`, alias: `@handlers`)
 
 Handlers take on the request, and grab all necessary data for the task at hand, be it from URL parameters, request body, query parameters, and so on. It also does basic validation, such as parameter existence and type checks. Afterwards, the handlers will call the relevant services to carry out part of the task. Handlers may call multiple services to do the work.
 
 *Stack used*: Express
 
-### Services (`src/services`)
+### Services (`src/services`, alias: `@services`)
 
 Services are the core of the processing. Essentially, services would call data accessor modules to operate on data.
 
-### Database Models (`src/db`)
+### Database Models (`src/db`, alias: `@db`)
 
 Database models take care of doing operations on the database.
 
 *Stack used*: Sequelize
 
-### Firebase Models (`src/firebase`)
+### Firebase Models (`src/firebase`, alias: `@fb`)
 
 This is the module that interfaces the operations to the Firebase user storage. Not only CRUD operations on users, the module also authenticates and authorizes users.
