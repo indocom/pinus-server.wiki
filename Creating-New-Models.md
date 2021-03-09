@@ -3,13 +3,13 @@ The process of creating a new Model is simple, but because Sequelize is not opti
 The command to generate a new model is:
 
 ```bash
-yarn model:generate --name MODEL_NAME --attributes ATTRIBUTE_1:TYPE_1 ATTRIBUTE_2:TYPE_2 ...
+yarn model:generate --name MODEL_NAME --attributes ATTRIBUTE_1:TYPE_1, ATTRIBUTE_2:TYPE_2, ...
 ```
 
 For example:
 
 ```bash
-yarn model:generate --name sample --attributes name:string value:integer extra_data:array:string
+yarn model:generate --name sample --attributes name:string value:integer, extra_data:array:string
 ```
 
 Table and attribute naming must adhere to our [Database conventions](https://github.com/indocom/pinus-server/wiki/Database-Conventions).
