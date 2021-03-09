@@ -14,5 +14,5 @@
 - WIP: [Making a seed file](https://github.com/indocom/pinus-server/wiki/Making-a-Seed-File)
 
 ### Documenting
+- [Maintaining documentations](https://github.com/indocom/pinus-server/wiki/Maintaining-Documentations)
 - WIP: [OpenAPI documentation guide](https://github.com/indocom/pinus-server/wiki/OpenAPI-Documentation-Guide)
-- WIP: [Maintaining documentations](https://github.com/indocom/pinus-server/wiki/Maintaining-Documentation)
