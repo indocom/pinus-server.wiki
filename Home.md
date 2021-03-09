@@ -1,6 +1,6 @@
 Welcome to the PINUS Server wiki!
 
-Please refer below on the sections and pages in this wiki. This is also available in the sidebar on the right.
+Refer below on the sections and pages available. This is also available in the sidebar on the right whenever you visit a page.
 
 ### [Architecture Design](https://github.com/indocom/pinus-server/wiki/Architecture-Design)
 
