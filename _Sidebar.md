@@ -15,3 +15,4 @@
 
 ### Documenting
 - WIP: [OpenAPI documentation guide](https://github.com/indocom/pinus-server/wiki/OpenAPI-Documentation-Guide)
+- WIP: [Maintaining documentations](https://github.com/indocom/pinus-server/wiki/Maintaining-Documentation)
