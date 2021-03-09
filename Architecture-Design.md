@@ -7,8 +7,8 @@
 The architecture can be categorized into three layers:
 
 - HTTP/Express Context, that deals with the HTTP side of things 
-- Services, that is the core 
-- Data Accessors,
+- Services, that is the core logic of the server
+- Data Accessors, which provides abstraction for data access/modification
 
 ### Routers (`src/routes`)
 
